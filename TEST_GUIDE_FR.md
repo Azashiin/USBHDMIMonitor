@@ -1,4 +1,8 @@
-# USB HDMI Monitor 1.53.0 — préversion publique
+# USB HDMI Monitor 1.53.1 — préversion publique
+
+## Tester le retard et les fréquences
+
+Consultez le [guide fréquences et latence](docs/LATENCY_FR.md). Comparez 1.53.0 et 1.53.1 à réglages identiques, d’abord en mode Douce puis avec FSR. Notez le modèle du boîtier et exportez le diagnostic après reproduction. Les fps du boîtier ne sont pas la résolution d’affichage agrandie.
 
 ## Tester FSR 1 sur la RTX 4060
 
@@ -62,7 +66,7 @@ La configuration est conservée dans `%APPDATA%\USB HDMI Monitor`, avec les coul
 
 ## Validation de cette livraison
 
-37 contrôles natifs automatisés et les contrôles de livraison sont fournis dans `VALIDATION_RESULTS.txt`. Ils couvrent notamment les médias synthétiques, les conversions ICC, le rendu GPU, les captures sRGB, les chemins Unicode et les anciens correctifs de stabilité.
+42 contrôles natifs automatisés et les contrôles de livraison sont fournis dans `VALIDATION_RESULTS.txt`. Ils couvrent notamment les médias synthétiques, les conversions ICC, le rendu GPU, les captures sRGB, les chemins Unicode et les anciens correctifs de stabilité.
 
 L'interface a aussi été vérifiée sur la mire. La capture HDMI réelle, le monitoring audio matériel, les reconnexions physiques et les sessions prolongées restent à valider par le testeur. Aucune exactitude colorimétrique mesurée n'est revendiquée. Cette chaîne d'affichage est SDR 8 bits ; le HDR n'est pas implémenté.
 

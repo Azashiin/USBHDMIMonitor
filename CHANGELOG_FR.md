@@ -3,6 +3,15 @@
 Cet historique ne conserve plus que les grands jalons du produit.
 Les petits correctifs, ajustements UI et etapes intermediaires trop fines sont volontairement retires.
 
+## 1.53.1 — build 1057 — préversion capture et fréquences
+
+- Encodage du replay et des vidéos sur un worker séparé : il ne bloque plus la prochaine lecture USB.
+- Une seule image récente en attente sous charge, avec conservation de son horodatage ; les fichiers enregistrés peuvent perdre des images si l’encodage ne suit pas.
+- Lecture des fréquences nominales et des bornes explicitement déclarées par le pilote, sans inventer de fréquence intermédiaire.
+- Réessai des autres formats USB déclarés à la même résolution/fréquence si le format préféré est refusé.
+- Export de diagnostic enrichi : format demandé, format négocié, fréquence mesurée, modes du pilote et images d’enregistrement remplacées.
+- Cinq nouveaux contrôles ciblés ; latence HDMI et disponibilité du 1440p60 à confirmer avec le boîtier réel.
+
 ## 1.53.0 — build 1056 — préversion FSR 1
 
 - Moteur spatial Direct3D 11 : reconstruction EASU puis netteté adaptative RCAS, jusqu'en 4K UHD.

@@ -4,11 +4,11 @@ Un moniteur Windows natif pour afficher une console ou une autre source HDMI à 
 
 [English](./README.md) · [Releases](https://github.com/Azashiin/USBHDMIMonitor/releases) · [Historique](./CHANGELOG_FR.md) · [Licence](./LICENSE.txt)
 
-## Préversion publique 1.53.0 — build 1056
+## Préversion publique 1.53.1 — build 1057
 
-Cette préversion ajoute un moteur d'agrandissement spatial **FidelityFX FSR 1**, avec reconstruction EASU et netteté adaptative RCAS, pour afficher une entrée 1080p jusqu'en 4K. Il s'active dans Paramètres > Vidéo > Moteur d'agrandissement. Le mode standard reste le réglage par défaut ; le coût GPU et le délai réel restent à vérifier sur le boîtier du testeur.
+Cette préversion corrige une cause de retard logiciel : l’encodage du replay et des vidéos est séparé de la capture, avec une seule image récente en attente sous charge. Les fréquences minimales/maximales explicitement annoncées par le pilote sont désormais prises en compte, notamment un 1440p60 disponible via une fréquence maximale. Elle n’ajoute aucun mode que le boîtier ne déclare pas. Le délai réel reste à vérifier sur le matériel du testeur.
 
-**[Télécharger l'installateur 1.53.0](https://github.com/Azashiin/USBHDMIMonitor/releases/download/v1.53.0/USBHDMIMonitor-Setup-v1.53.0.exe)** · [Notes et fichiers de la préversion](https://github.com/Azashiin/USBHDMIMonitor/releases/tag/v1.53.0)
+**[Télécharger l'installateur 1.53.1](https://github.com/Azashiin/USBHDMIMonitor/releases/download/v1.53.1/USBHDMIMonitor-Setup-v1.53.1.exe)** · [Notes et fichiers de la préversion](https://github.com/Azashiin/USBHDMIMonitor/releases/tag/v1.53.1)
 
 La version stable précédente reste disponible : [installateur 1.51.0](https://github.com/Azashiin/USBHDMIMonitor/releases/download/v1.51.0/USBHDMIMonitor-Setup-v1.51.0.exe).
 
@@ -37,7 +37,7 @@ Ces réglages modifient l'image vidéo dans l'application. Le mode Jeu est un pr
 
 ## Démarrage rapide
 
-1. Lancez l'installateur `USBHDMIMonitor-Setup-v1.53.0.exe` et suivez l'assistant.
+1. Lancez l'installateur `USBHDMIMonitor-Setup-v1.53.1.exe` et suivez l'assistant.
 2. Lancez **USB HDMI Monitor** depuis le menu Démarrer, puis choisissez le boîtier, la résolution et la fréquence. L'application peut ouvrir automatiquement la source sélectionnée.
 3. Sans boîtier, utilisez le raccourci **Mire de demonstration** du menu Démarrer ou **Mire démo** dans l'application : la mire n'ouvre aucun périphérique de capture ou audio.
 4. Ouvrez **Image** pour régler le rendu, ou **Paramètres** pour les captures, l'audio, les enregistrements et les raccourcis.
@@ -70,3 +70,5 @@ Pour signaler un problème, indiquez la version, le modèle du boîtier, la sour
 Ce dépôt distribue les binaires, la documentation, les captures et les notes de version. Le code source est maintenu séparément dans un dépôt privé. Voir [LICENSE.txt](./LICENSE.txt) pour les conditions de distribution.
 
 Les captures HDMI de la version stable précédente restent disponibles dans [media/screenshots](./media/screenshots).
+
+[Fréquences et latence](docs/LATENCY_FR.md)

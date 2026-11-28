@@ -4,11 +4,11 @@ A native Windows monitor for viewing a console or another HDMI source through a 
 
 [Français](./README_FR.md) · [Releases](https://github.com/Azashiin/USBHDMIMonitor/releases) · [Changelog](./CHANGELOG.md) · [License](./LICENSE.txt)
 
-## Public preview 1.53.0 — build 1056
+## Public preview 1.53.1 — build 1057
 
-This preview adds a **FidelityFX FSR 1** spatial upscaling engine: EASU reconstruction plus adaptive RCAS sharpening, for displaying a 1080p input up to 4K. Enable it in Settings > Video > Upscaling engine. Standard remains the default; GPU cost and real capture latency still require testing on the target hardware.
+This preview addresses a software delay path by separating replay/video encoding from capture, with at most one recent frame waiting under load. Explicit driver-reported frame-rate endpoints are now included, including 1440p60 when reported as a maximum. It does not invent modes unsupported by the adapter. Physical controller-to-screen latency still requires testing on the target hardware.
 
-**[Download installer 1.53.0](https://github.com/Azashiin/USBHDMIMonitor/releases/download/v1.53.0/USBHDMIMonitor-Setup-v1.53.0.exe)** · [Preview notes and files](https://github.com/Azashiin/USBHDMIMonitor/releases/tag/v1.53.0)
+**[Download installer 1.53.1](https://github.com/Azashiin/USBHDMIMonitor/releases/download/v1.53.1/USBHDMIMonitor-Setup-v1.53.1.exe)** · [Preview notes and files](https://github.com/Azashiin/USBHDMIMonitor/releases/tag/v1.53.1)
 
 The previous stable release remains available: [1.51.0 installer](https://github.com/Azashiin/USBHDMIMonitor/releases/download/v1.51.0/USBHDMIMonitor-Setup-v1.51.0.exe).
 
@@ -37,7 +37,7 @@ These controls adjust the video picture in the app. Game is a visual preset and 
 
 ## Quick start
 
-1. Run `USBHDMIMonitor-Setup-v1.53.0.exe` and follow the setup wizard.
+1. Run `USBHDMIMonitor-Setup-v1.53.1.exe` and follow the setup wizard.
 2. Launch **USB HDMI Monitor** from the Start menu and select the capture device, resolution and frame rate. The app may open the selected device automatically.
 3. Without an adapter, use the **Demo pattern** Start menu shortcut or the demo button in the app. The pattern does not open a capture or audio device.
 4. Open **Picture** to adjust the image, or **Settings** for screenshots, audio, recordings and shortcuts.
@@ -70,3 +70,5 @@ When filing an [issue](https://github.com/Azashiin/USBHDMIMonitor/issues), inclu
 This repository distributes binaries, documentation, screenshots and release notes. Application source code is maintained separately in a private repository. See [LICENSE.txt](./LICENSE.txt) for distribution terms.
 
 Earlier stable-release HDMI screenshots remain in [media/screenshots](./media/screenshots).
+
+[French frame-rate and latency guide](docs/LATENCY_FR.md)

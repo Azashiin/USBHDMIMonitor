@@ -1,4 +1,8 @@
-# USB HDMI Monitor 1.53.0 — public preview test guide
+# USB HDMI Monitor 1.53.1 — public preview test guide
+
+## Test capture delay and frame rates
+
+See the [French frame-rate and latency guide](docs/LATENCY_FR.md). Compare 1.53.0 and 1.53.1 using identical settings, first with Smooth and then FSR. Record the adapter model and export diagnostics after reproduction. Capture frame rates are independent of upscaled display resolution.
 
 ## Test FSR 1 on the RTX 4060
 
@@ -51,6 +55,6 @@ Settings: `%APPDATA%\USB HDMI Monitor`. Picture preferences: `USBHDMIMonitor.ini
 
 ## Validation
 
-`VALIDATION_RESULTS.txt` lists 37 passing native checks plus release checks. They exercise synthetic media, picture-mode memory, migration, white balance, sharpness, GPU/WARP rendering, ICC conversion, Unicode paths and release metadata. Hardware capture, audio, USB reconnections and long sessions remain to be verified by testers.
+`VALIDATION_RESULTS.txt` lists 42 passing native checks plus release checks. They exercise synthetic media, picture-mode memory, migration, white balance, sharpness, GPU/WARP rendering, ICC conversion, Unicode paths and release metadata. Hardware capture, audio, USB reconnections and long sessions remain to be verified by testers.
 
 For feedback, provide app version, adapter model, HDMI source, resolution/frame rate, Windows version and exact reproduction steps in the repository's issues. Review any diagnostic archive before sharing it.

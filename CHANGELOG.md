@@ -3,6 +3,15 @@
 This changelog now keeps only the main product milestones.
 Small fixes, UI polish passes, and short-lived intermediate steps are intentionally omitted.
 
+## 1.53.1 — build 1057 — capture and frame-rate preview
+
+- Replay/video encoding runs on a separate worker and no longer blocks the next USB read.
+- At most one recent recording frame waits under load, retaining its timestamp; encoded files may drop frames when encoding cannot keep up.
+- Enumerate nominal rates and explicitly reported endpoints without inventing intermediate frame rates.
+- Retry other declared USB formats at the same resolution/rate when the preferred subtype is rejected.
+- Diagnostics include requested/negotiated modes, measured capture rate, driver modes and replaced recording frames.
+- Five targeted regressions; real HDMI delay and 1440p60 availability still require capture-adapter validation.
+
 ## 1.53.0 — build 1056 — FSR 1 preview
 
 - Optional Direct3D 11 spatial EASU reconstruction and adaptive RCAS sharpening up to 4K UHD.
